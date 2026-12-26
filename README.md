@@ -64,7 +64,7 @@ Canlı doğrulama örnekleri:
 
 ### 2. Kaynak Koddan Çalıştırma
 ```bash
-git clone [https://github.com/yurtman421/mobil-uygulama-gizlilik-analizi.git](https://github.com/yurtman421/mobil-uygulama-gizlilik-analizi.git)
+git clone https://github.com/yurtman421/mobil-uygulama-gizlilik-analizi.git
 cd mobil-uygulama-gizlilik-analizi
 pip install -r requirements.txt
 
