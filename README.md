@@ -39,3 +39,52 @@ mobil-uygulama-gizlilik-analizi/
 ├── desktop_app.py         # CustomTkinter masaüstü arayüzü
 ├── requirements.txt       # Web / ortak çekirdek bağımlılıkları
 └── requirements-desktop.txt # Masaüstü ve PyInstaller bağımlılıkları
+```
+
+## Başlangıç Veri Seti Bulguları (n = 20)
+
+| Ölçüt | Sosyal Medya (n = 10) | Mobil Oyun (n = 10) | Oran / Fark |
+| --- | :---: | :---: | :---: |
+| Ort. Toplam İzin | 13,3 | 6,1 | 2,18 kat |
+| Ort. Hassas İzin | 5,3 | 1,5 | 3,53 kat |
+| Hassas / Toplam Payı | %39,8 | %24,6 | +15,2 puan |
+| Konum İzni Oranı | %80 | %0 | +80 puan |
+| Mikrofon İzni Oranı | %90 | %30 | +60 puan |
+| Kamera İzni Oranı | %100 | %10 | +90 puan |
+| Rehber İzni Oranı | %100 | %0 | +100 puan |
+
+Canlı doğrulama örnekleri:
+- **Spotify (`com.spotify.music`):** 31 toplam izin, 11 hassas izin — **100,0 / 100 (Yüksek Risk)**
+- **Subway Surfers (`com.kiloo.subwaysurf`):** 6 toplam izin, 0 hassas izin — **6,0 / 100 (Düşük Risk)**
+
+## Kurulum ve Çalıştırma
+
+### 1. Kurulumsuz Masaüstü Sürüm (Windows)
+[Releases sayfasından](https://github.com/yurtman421/mobil-uygulama-gizlilik-analizi/releases/tag/v1.0.0) `MobilGizlilikAnaliz.exe` (84 MB) dosyasını indirip doğrudan çalıştırabilirsiniz.
+
+### 2. Kaynak Koddan Çalıştırma
+```bash
+git clone [https://github.com/yurtman421/mobil-uygulama-gizlilik-analizi.git](https://github.com/yurtman421/mobil-uygulama-gizlilik-analizi.git)
+cd mobil-uygulama-gizlilik-analizi
+pip install -r requirements.txt
+
+# Web arayüzü
+streamlit run web_app.py
+
+# Masaüstü arayüzü (ek bağımlılıklarla)
+pip install -r requirements-desktop.txt
+python desktop_app.py
+```
+
+### 3. Otomatik Testleri Çalıştırma (PyTest)
+```bash
+python -m pytest -v
+```
+Son doğrulama çıktısı: **16 passed in 2.94s** (Python 3.14.7, pytest-9.2.0).
+
+## Akademik Bilgi
+
+- **Yazar:** Yusuf Yurtman
+- **Kurum:** Marmara Üniversitesi — Bilgisayar Programcılığı (Uzaktan Eğitim)
+- **Ders:** Araştırma Yöntem ve Teknikleri
+- **İletişim:** yusufyurtman6@gmail.com
